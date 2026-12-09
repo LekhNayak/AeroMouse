@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 800" width="1240" height="800" role="img" aria-label="Diagram 6: pod stack-up and footprint check">
-<rect x="0.0" y="0.0" width="1240.0" height="800.0" rx="0" fill="#fbfaf6" stroke="none" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1260 860" width="1260" height="860" role="img" aria-label="Diagram 6: pod stack-up and footprint check">
+<rect x="0.0" y="0.0" width="1260.0" height="860.0" rx="0" fill="#fbfaf6" stroke="none" stroke-width="1.5"/>
 <text x="24.0" y="34.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="start" font-weight="bold" fill="#222222">Diagram 6: pod stack-up and footprint check</text>
-<text x="24.0" y="58.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#555">All sizes and weights are estimates from typical parts. Weigh and measure your own parts before printing the shell.</text>
+<text x="24.0" y="58.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#555">Part sizes are retailer-listed values for the Adafruit gauge and haptic boards and a typical 503040 cell. Measure YOUR parts before printing the shell.</text>
 <text x="90.0" y="96.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#222222">Exploded side view, top to bottom</text>
 <rect x="90.0" y="120.0" width="330.0" height="40.0" rx="4" fill="#cbd5e1" stroke="#111" stroke-width="1.6"/>
 <text x="255.0" y="137.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111">Lid with OLED window</text>
@@ -18,16 +18,16 @@
 <line x1="255.0" y1="249.0" x2="250.7" y2="240.0" stroke="#888" stroke-width="1.6" stroke-linecap="round"/>
 <line x1="255.0" y1="249.0" x2="259.3" y2="240.0" stroke="#888" stroke-width="1.6" stroke-linecap="round"/>
 <rect x="90.0" y="252.0" width="330.0" height="64.0" rx="4" fill="#3f7d58" stroke="#111" stroke-width="1.6"/>
-<text x="255.0" y="269.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#fff">One perfboard: XIAO (flat), gauge + haptic</text>
-<text x="255.0" y="284.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#fff">breakouts, 1 kΩ + TVS, 8-pin connector</text>
-<text x="255.0" y="308.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#e5e7eb">~1.6 mm board + parts, ~6-7 mm tall</text>
+<text x="255.0" y="269.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#fff">One layer: XIAO, MAX17048 + DRV2605L boards,</text>
+<text x="255.0" y="284.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#fff">1 kΩ + TVS, 8-pin connector, slide switch</text>
+<text x="255.0" y="308.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#e5e7eb">tallest part ~7 mm (gauge JST ports)</text>
 <text x="434.0" y="288.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">~10 g</text>
 <line x1="255.0" y1="318.0" x2="255.0" y2="339.0" stroke="#888" stroke-width="1.6" stroke-linecap="round"/>
 <line x1="255.0" y1="339.0" x2="250.7" y2="330.0" stroke="#888" stroke-width="1.6" stroke-linecap="round"/>
 <line x1="255.0" y1="339.0" x2="259.3" y2="330.0" stroke="#888" stroke-width="1.6" stroke-linecap="round"/>
 <rect x="90.0" y="342.0" width="330.0" height="44.0" rx="4" fill="#b7791f" stroke="#111" stroke-width="1.6"/>
 <text x="255.0" y="359.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#fff">600 mAh LiPo 503040</text>
-<text x="255.0" y="378.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#e5e7eb">5 x 30 x 40 mm</text>
+<text x="255.0" y="378.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#e5e7eb">5 x 30 x ~42 mm (check yours)</text>
 <text x="434.0" y="368.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">~10-11 g</text>
 <line x1="255.0" y1="388.0" x2="255.0" y2="409.0" stroke="#888" stroke-width="1.6" stroke-linecap="round"/>
 <line x1="255.0" y1="409.0" x2="250.7" y2="400.0" stroke="#888" stroke-width="1.6" stroke-linecap="round"/>
@@ -36,40 +36,42 @@
 <text x="255.0" y="429.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#111">Base, LRA pressed under it</text>
 <text x="255.0" y="446.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="middle" font-weight="normal" fill="#333">printed ~2 mm, LRA ~1.5-3.5 mm below</text>
 <text x="434.0" y="437.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">~4 g</text>
-<text x="90.0" y="486.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#7a3b00">Stack height about 19-21 mm (est.), roughly 4 mm of it the OLED.</text>
-<text x="90.0" y="504.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">The spec's 15 mm goal did not include the screen.</text>
+<text x="90.0" y="486.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="bold" fill="#7a3b00">Stack height about 21-23 mm (est.), roughly 4 mm of it the OLED.</text>
+<text x="90.0" y="504.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">The spec's 15 mm goal did not include the screen or these board sizes.</text>
 <text x="90.0" y="522.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">Parts total about 29 g; with strap and wires expect 35-45 g.</text>
 <text x="90.0" y="540.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">Goal is 45 g or less: weigh each part on a 0.1 g kitchen scale.</text>
-<text x="560.0" y="96.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#222222">Top-down footprint, 45 x 35 mm shell at 8 px per mm</text>
-<rect x="560.0" y="130.0" width="360.0" height="280.0" rx="12" fill="#eef0f4" stroke="#555" stroke-width="2.4" stroke-dasharray="8 5"/>
-<rect x="580.0" y="150.0" width="320.0" height="240.0" rx="4" fill="none" stroke="#b7791f" stroke-width="1.6" stroke-dasharray="3 4"/>
-<rect x="580.0" y="146.0" width="168.0" height="142.4" rx="3" fill="#262a31" stroke="#111" stroke-width="1.4"/>
-<text x="664.0" y="220.2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#fff">XIAO</text>
-<text x="664.0" y="234.2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#fff">21 x 17.8</text>
-<rect x="760.0" y="146.0" width="144.0" height="144.0" rx="3" fill="#3f7d58" stroke="#111" stroke-width="1.4"/>
-<text x="832.0" y="221.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#fff">DRV2605L</text>
-<text x="832.0" y="235.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#fff">~18 x 18 (est.)</text>
-<rect x="580.0" y="306.0" width="176.0" height="88.0" rx="3" fill="#3f7d58" stroke="#111" stroke-width="1.4"/>
-<text x="668.0" y="353.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#fff">MAX17048</text>
-<text x="668.0" y="367.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#fff">~22 x 11 (est.)</text>
-<rect x="768.0" y="306.0" width="132.0" height="40.0" rx="3" fill="#c9a227" stroke="#111" stroke-width="1.4"/>
-<text x="834.0" y="329.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#111">1 kΩ + TVS</text>
-<rect x="768.0" y="354.0" width="132.0" height="40.0" rx="3" fill="#444" stroke="#111" stroke-width="1.4"/>
-<text x="834.0" y="377.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#fff">8-pin conn.</text>
-<text x="560.0" y="436.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">The OLED (38 x 12 mm) sits on the lid above the XIAO, not beside it.</text>
-<text x="560.0" y="454.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">USB-C end of the XIAO points to the wrist edge (left side here).</text>
-<text x="560.0" y="472.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#b7791f">Dashed orange outline = the LiPo (40 x 30 mm) underneath all of this.</text>
-<line x1="560.0" y1="116.0" x2="920.0" y2="116.0" stroke="#555" stroke-width="1.2" stroke-linecap="round"/>
-<text x="740.0" y="110.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#555">45 mm</text>
-<line x1="546.0" y1="130.0" x2="546.0" y2="410.0" stroke="#555" stroke-width="1.2" stroke-linecap="round"/>
-<text x="540.0" y="270.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" fill="#555">35 mm</text>
-<rect x="560.0" y="490.0" width="600.0" height="250.0" rx="8" fill="#fff" stroke="#c9c5b7" stroke-width="1.5"/>
-<text x="576.0" y="516.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#222222">Fit check on paper before you print the shell (Stage 7)</text>
-<text x="576.0" y="544.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#222222">1. Draw a 45 x 35 mm rectangle on paper (this diagram is not 1:1).</text>
-<text x="576.0" y="566.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#222222">2. Lay the real XIAO, both breakouts, the connector and the LiPo on it.</text>
-<text x="576.0" y="588.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#222222">3. If the top layer does not fit in 45 x 35 mm, grow the shell to about</text>
-<text x="576.0" y="610.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#222222">    55 x 38 mm, or stack one breakout on the other (taller pod).</text>
-<text x="576.0" y="632.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#222222">4. Keep 2 mm of wall all round, and 3 mm under the USB-C port.</text>
-<text x="576.0" y="654.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#222222">5. Make sure the LRA touches the base (it must press on the skin).</text>
-<text x="576.0" y="676.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#222222">6. Route the connector at the fingers end, USB-C at the wrist end.</text>
+<text x="560.0" y="96.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#222222">Top-down layout, 58 x 44 mm shell at 8 px per mm</text>
+<rect x="560.0" y="130.0" width="464.0" height="352.0" rx="12" fill="#eef0f4" stroke="#555" stroke-width="2.4" stroke-dasharray="8 5"/>
+<rect x="624.0" y="186.0" width="336.0" height="240.0" rx="4" fill="none" stroke="#b7791f" stroke-width="1.6" stroke-dasharray="3 4"/>
+<rect x="576.0" y="146.0" width="205.6" height="162.4" rx="3" fill="#2f6fb0" stroke="#111" stroke-width="1.4"/>
+<text x="678.8" y="230.2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#fff">MAX17048</text>
+<text x="678.8" y="244.2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#fff">25.7 x 20.3 (listed)</text>
+<rect x="789.6" y="146.0" width="168.0" height="142.4" rx="3" fill="#262a31" stroke="#111" stroke-width="1.4"/>
+<text x="873.6" y="220.2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#fff">XIAO</text>
+<text x="873.6" y="234.2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#fff">21 x 17.8</text>
+<rect x="576.0" y="322.0" width="206.4" height="142.4" rx="3" fill="#2f6fb0" stroke="#111" stroke-width="1.4"/>
+<text x="679.2" y="396.2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#fff">DRV2605L</text>
+<text x="679.2" y="410.2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="9.5" text-anchor="middle" font-weight="normal" fill="#fff">25.8 x 17.8 (listed)</text>
+<rect x="789.6" y="322.0" width="112.0" height="48.0" rx="3" fill="#c9a227" stroke="#111" stroke-width="1.4"/>
+<text x="845.6" y="349.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#111">1 kΩ + TVS</text>
+<rect x="789.6" y="378.0" width="160.0" height="27.2" rx="3" fill="#444" stroke="#111" stroke-width="1.4"/>
+<text x="869.6" y="394.6" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#fff">8-pin conn.</text>
+<rect x="789.6" y="413.2" width="72.0" height="40.0" rx="3" fill="#6b7280" stroke="#111" stroke-width="1.4"/>
+<text x="825.6" y="436.2" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#fff">switch</text>
+<text x="560.0" y="508.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">The OLED (about 36-41 mm long, 12 mm wide) sits on the lid above these, not beside them.</text>
+<text x="560.0" y="526.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">USB-C end of the XIAO points to the wrist edge (right side here); cut-out in the shell wall.</text>
+<text x="560.0" y="544.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#b7791f">Dashed orange = the LiPo (about 42 x 30 mm) underneath all of this.</text>
+<line x1="560.0" y1="116.0" x2="1024.0" y2="116.0" stroke="#555" stroke-width="1.2" stroke-linecap="round"/>
+<text x="792.0" y="110.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#555">58 mm</text>
+<line x1="546.0" y1="130.0" x2="546.0" y2="482.0" stroke="#555" stroke-width="1.2" stroke-linecap="round"/>
+<text x="540.0" y="306.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" text-anchor="end" font-weight="normal" fill="#555">44 mm</text>
+<rect x="560.0" y="590.0" width="650.0" height="230.0" rx="8" fill="#fff" stroke="#c9c5b7" stroke-width="1.5"/>
+<text x="576.0" y="616.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#222222">Fit check on paper before you print the shell (Stage 7)</text>
+<text x="576.0" y="644.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#222222">1. Draw a 58 x 44 mm rectangle on paper (this diagram is not 1:1).</text>
+<text x="576.0" y="666.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#222222">2. Lay the real XIAO, both breakouts, the connector and the LiPo on it.</text>
+<text x="576.0" y="688.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#222222">3. The listed Adafruit boards do not fit the spec's 45 x 35 mm shell.</text>
+<text x="576.0" y="710.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#222222">    Smaller clones may; otherwise stack the boards (taller pod).</text>
+<text x="576.0" y="732.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#222222">4. Keep 2 mm of wall all round, and 3 mm under the USB-C port.</text>
+<text x="576.0" y="754.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#222222">5. Make sure the LRA touches the base (it must press on the skin).</text>
+<text x="576.0" y="776.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="normal" fill="#222222">6. Route the connector at the fingers end, USB-C at the wrist end.</text>
 </svg>

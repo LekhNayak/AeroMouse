@@ -39,6 +39,22 @@ PNG copies of each are in [img/png/](img/png/).
 | Phone with 240 fps video | latency test (Stage 9) |
 | Windows PC with Bluetooth LE | pairing |
 
+### Exact parts (what the diagrams and the image prompts assume)
+
+| Part | Exact item | Size and weight | Source |
+|---|---|---|---|
+| Microcontroller | Seeed Studio **XIAO nRF52840 Sense** (IMU LSM6DS3TR-C and PDM mic on board, USB-C, 14 pins, onboard antenna) | 21 x 17.8 mm | Seeed wiki |
+| Fuel gauge | **MAX17048 breakout**, taken to be the Adafruit board: two equivalent JST-PH ports, two STEMMA QT sockets, pins VIN, Bat, GND, SCL, SDA, INT, QStart, 10 kΩ pull-ups, green "on" LED | 25.7 x 20.3 x 7.2 mm, 2.6 g | retailer listing, Adafruit guide |
+| Haptic driver | **DRV2605L breakout**, taken to be the Adafruit board: VIN, GND, SCL, SDA, INT, Motor + and -, two STEMMA QT sockets, 10 kΩ pull-ups, green "on" LED, header strip supplied loose | 25.8 x 17.8 x 4.6 mm, 1.7 g | retailer listing, Adafruit guide |
+| Motor | 8 to 10 mm **LRA** coin motor, two thin leads | about 10 mm round, about 3.5 mm thick *(est.)* | BOM estimate |
+| Screen | **0.91 in 128 x 32 SSD1306** I²C OLED module, 4-pin (GND, VCC, SCL, SDA is the common order) | 36 to 41 mm x about 12 mm, varies by maker | retailer listings |
+| Battery | **600 mAh protected LiPo, type 503040**, 2 wires and a JST plug | 5 x 30 x about 42 mm typical (some listings say 40) | retailer listings |
+| Switch | small SPDT **slide switch**, in the + battery lead | a few mm | BOM |
+| Contacts | **6 mm tactile buttons** (bench only), **1 kΩ** resistors (brown, black, red), TVS diodes | | |
+| Glove | stretch glove, silver-grey **conductive fabric**, **conductive thread**, 30 AWG silicone leads | | BOM |
+
+I assumed the Adafruit versions of the two breakouts because they are the documented ones. **If you bought a different brand, your boards will differ in size, colour and pin names:** measure them, and adjust the rows above.
+
 ---
 
 ## 1. Master pin map
@@ -90,7 +106,8 @@ The XIAO's internal pull-up (about 13 kΩ) holds the pin at 3.3 V. A closed cont
 
 ### 2.4 Haptics (DRV2605L + LRA)
 - VIN to 3V3, GND to GND, SDA, SCL as above.
-- **EN:** tie it to VIN (as in [Diagram 3](img/03-breadboard-layout.svg)), or wire D10 to EN (as in Diagram 2). The firmware drives D10 HIGH and never pulls it LOW, so doing both is harmless but pointless.
+- **EN:** if your breakout has an EN pin, tie it to VIN (as in [Diagram 3](img/03-breadboard-layout.svg)), or wire D10 to EN (as in Diagram 2). The firmware drives D10 HIGH and never pulls it LOW, so doing both is harmless but pointless. The Adafruit board's pinout page lists no EN pin, so there is nothing to wire and D10 stays free.
+- The Adafruit board has 10 kΩ pull-ups on SDA and SCL to its VIN.
 - LRA to OUT+ and OUT-. It has no polarity.
 - Stick the LRA to the base of the pod so it presses on the skin.
 - **Risk to test (Stage 4):** the XIAO's 3V3 pin may sag during a buzz. If it does, power the DRV2605L from the battery rail (BAT+ after the switch) and **remove the I²C pull-ups from that breakout**, because pull-ups tied to 4.2 V would exceed what the nRF52840 pins tolerate.
@@ -106,6 +123,8 @@ LiPo − ───────────────────┬──► X
                           └──► (gauge GND already on the GND rail)
 ```
 - The gauge must see the cell voltage directly, so its battery input goes on the **same node** as XIAO BAT+. Breakouts name this pin differently (BAT, CELL, VBAT): check yours.
+- **With the Adafruit MAX17048 board** there is a simpler way that keeps the gauge on the cell. Its two JST-PH ports are equivalent: plug the LiPo into one, and take the load from the other port (or from the Bat pin, which outputs the battery voltage) through the slide switch to XIAO BAT+. The gauge then sits ahead of the switch, in series with the charge path. Diagrams 2 and 3 draw the generic "BAT pin" version; the two are electrically equivalent for charging (still only with the switch ON).
+- **A gauge may not answer without a battery.** One retailer summary of the Adafruit guide says the MAX17048 is powered by the connected battery, while the pinout page says VIN accepts 3 to 5 V. Test it: if `scan` misses `0x36` on USB alone but finds it once the battery is connected, that is why.
 - **Charging only works with the switch ON.** The switch sits between the cell and the XIAO's charger.
 - **Bench with no battery.** If the gauge is fitted but no battery is, it reads about 0%. The firmware now ignores low-battery warnings and deep sleep while USB is plugged in, so the glove will not power itself off during bench work. The OLED will still show 0% and `USB`; that is expected until Stage 5.
 
@@ -297,7 +316,7 @@ Run it connected for an hour doing normal things. Then:
 **Gate:** no random disconnects; the link drop releases everything.
 
 ### Stage 7: build the pod
-1. Lay the real XIAO, both breakouts, the connector and the LiPo on a sheet of paper over a 45 x 35 mm rectangle ([Diagram 6](img/06-pod-stackup.svg)). If the top layer does not fit with 2 mm of wall, plan a larger shell (about 55 x 38 mm) before you print.
+1. Lay the real XIAO, both breakouts, the connector, the slide switch and the LiPo on a sheet of paper ([Diagram 6](img/06-pod-stackup.svg)). **The Adafruit-size boards (25.7 x 20.3 mm and 25.8 x 17.8 mm) and a 42 mm LiPo do not fit the spec's 45 x 35 mm shell.** Plan about 58 x 44 mm and about 21 to 23 mm tall *(est.)* with them; smaller clones may fit a smaller shell. Measure your own parts before you print.
 2. Move everything to one perfboard. Put the 1 kΩ + TVS parts next to the XIAO pins. Use a removable 8-pin connector for the seven glove leads (5 signals + 2 GND; one spare).
 3. Strain relief: heat-shrink and a dab of hot glue where leads meet the connector.
 4. Weigh the finished pod. Goal 45 g or less.
