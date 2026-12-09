@@ -121,3 +121,7 @@ Haptic effect IDs (4, 7, 10, 15, 47) come from the DRV2605L ROM library table; c
 
 - L0 (simulator): written and passing.
 - Firmware: compiles cleanly for `xiao_ble_sense` (RAM 6.5%, flash 19.4%, including the screen) but has not run on hardware yet. Next is spec build step 2: breadboard bring-up, then L3 (pairing, nRF Connect, latency video) and L4 (wear test).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
