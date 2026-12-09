@@ -1,0 +1,24 @@
+{
+  "name": "clutch_sweep",
+  "description": "R3: motion starts and stops with the clutch within one 10 ms report; cursor travel matches gain x angle.",
+  "duration_s": 4.5,
+  "dt_ms": 5,
+  "seed": 2,
+  "imu": {"gyro_bias_dps": [0.6, -0.4, 0.9], "gyro_noise_dps": 0.06},
+  "contacts": [
+    {"pad": "index_side", "from": 1.0, "to": 1.4},
+    {"pad": "index_side", "from": 2.0, "to": 4.0}
+  ],
+  "motion": [
+    {"from": 0.8, "to": 1.6, "yaw_dps": 40},
+    {"from": 2.2, "to": 3.0, "yaw_dps": 40},
+    {"from": 3.2, "to": 3.6, "pitch_dps": -30}
+  ],
+  "checks": [
+    {"type": "clutch_latency", "max_ms": 10, "from": 0.0, "to": 1.9},
+    {"type": "no_motion", "from": 1.42, "to": 2.0},
+    {"type": "gain_travel", "axis": "x", "from": 2.0, "to": 4.0, "tol": 0.10},
+    {"type": "gain_travel", "axis": "y", "from": 2.0, "to": 4.0, "tol": 0.10},
+    {"type": "no_motion", "from": 4.02, "to": 4.5}
+  ]
+}

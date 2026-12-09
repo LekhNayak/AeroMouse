@@ -1,0 +1,28 @@
+{
+  "name": "scroll_zoom",
+  "description": "Mode 1: ring hold + tilt scrolls (and turn pans); mode 2: ring hold + tilt is Ctrl + wheel zoom.",
+  "duration_s": 7.0,
+  "dt_ms": 5,
+  "seed": 12,
+  "contacts": [
+    {"pad": "ring",  "from": 1.0, "to": 2.0},
+    {"pad": "pinky", "from": 2.5, "to": 2.6},
+    {"pad": "ring",  "from": 3.0, "to": 4.0},
+    {"pad": "pinky", "from": 4.5, "to": 4.6},
+    {"pad": "pinky", "from": 5.0, "to": 5.1},
+    {"pad": "ring",  "from": 5.5, "to": 6.5}
+  ],
+  "motion": [
+    {"from": 1.2, "to": 1.8, "pitch_dps": 30},
+    {"from": 3.2, "to": 3.8, "pitch_dps": -30},
+    {"from": 5.7, "to": 6.3, "yaw_dps": 30}
+  ],
+  "checks": [
+    {"type": "wheel_travel", "axis": "wheel", "from": 1.0, "to": 2.1, "min_detents": 3, "sign": "-"},
+    {"type": "wheel_travel", "axis": "wheel", "from": 3.0, "to": 4.1, "min_detents": 3, "sign": "+"},
+    {"type": "wheel_travel", "axis": "pan", "from": 5.5, "to": 6.6, "min_detents": 3, "sign": "-"},
+    {"type": "no_motion", "from": 0.0, "to": 7.0},
+    {"type": "keys", "expect": ["ctrl"]},
+    {"type": "haptics", "expect": ["connect", "mode:2", "mode:3", "mode:1"]}
+  ]
+}

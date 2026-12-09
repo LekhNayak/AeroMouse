@@ -1,0 +1,12 @@
+{
+  "name": "still_hand",
+  "description": "R2: a still hand with tremor and gyro bias, clutch open, produces no cursor motion.",
+  "duration_s": 10.0,
+  "dt_ms": 5,
+  "seed": 11,
+  "imu": {"gyro_bias_dps": [1.2, -0.7, 2.5], "gyro_noise_dps": 0.06, "tremor_dps": 1.0},
+  "checks": [
+    {"type": "no_motion", "from": 0.0, "to": 10.0},
+    {"type": "haptics", "expect": ["connect"]}
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "double_click",
+  "description": "Two quick taps give two clicks inside the Windows double-click window, with no cursor motion between them.",
+  "duration_s": 2.2,
+  "dt_ms": 5,
+  "seed": 5,
+  "contacts": [
+    {"pad": "index_side", "from": 0.8, "to": 2.0},
+    {"pad": "index", "from": 1.00, "to": 1.08},
+    {"pad": "index", "from": 1.20, "to": 1.28}
+  ],
+  "motion": [{"from": 0.9, "to": 2.0, "yaw_dps": 20}],
+  "checks": [
+    {"type": "double_click", "from": 0.9, "to": 1.6, "max_interval_ms": 500},
+    {"type": "haptics", "expect": ["connect", "click", "click"]}
+  ]
+}

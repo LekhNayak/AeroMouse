@@ -1,0 +1,6 @@
+build/
+out/
+.pio/
+.vscode/
+__pycache__/
+.venv/

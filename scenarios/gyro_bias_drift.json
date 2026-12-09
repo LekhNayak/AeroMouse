@@ -1,0 +1,17 @@
+{
+  "name": "gyro_bias_drift",
+  "description": "Clutch held for 60 s on a still hand while the gyro bias drifts: under 5 px of cursor drift.",
+  "duration_s": 62.0,
+  "dt_ms": 5,
+  "seed": 8,
+  "imu": {
+    "gyro_bias_dps": [0.8, -0.5, 1.2],
+    "gyro_drift_dps_per_s": [0.01, -0.02, 0.03],
+    "gyro_noise_dps": 0.06,
+    "tremor_dps": 0.3
+  },
+  "contacts": [{"pad": "index_side", "from": 1.0, "to": 61.0}],
+  "checks": [
+    {"type": "max_motion", "from": 1.0, "to": 61.0, "max_px": 4}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "haptic_triggers",
+  "description": "R7: every gesture plays its own haptic cue; slides and voice send the right keys.",
+  "duration_s": 8.0,
+  "dt_ms": 5,
+  "seed": 10,
+  "contacts": [
+    {"pad": "index",  "from": 1.0, "to": 1.1},
+    {"pad": "middle", "from": 1.5, "to": 1.6},
+    {"pad": "pinky",  "from": 2.0, "to": 2.1},
+    {"pad": "pinky",  "from": 2.5, "to": 2.6},
+    {"pad": "ring",   "from": 3.0, "to": 3.1},
+    {"pad": "ring",   "from": 3.5, "to": 4.3},
+    {"pad": "pinky",  "from": 5.0, "to": 5.8},
+    {"pad": "pinky",  "from": 6.5, "to": 6.6},
+    {"pad": "index",  "from": 7.0, "to": 7.6}
+  ],
+  "checks": [
+    {"type": "haptics", "expect": ["connect", "click", "right_click", "mode:2", "mode:3",
+                                   "click", "click", "voice", "mode:1", "click", "click"]},
+    {"type": "keys", "expect": ["right", "left", "win+h"]},
+    {"type": "press_count", "button": "left", "count": 2},
+    {"type": "press_count", "button": "right", "count": 1}
+  ]
+}

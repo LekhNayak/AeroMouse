@@ -1,0 +1,14 @@
+{
+  "name": "battery_thresholds",
+  "description": "R6/R8: Battery Level reported on 5% steps; warnings at 15% and 5%; deep sleep at 2%.",
+  "duration_s": 45.0,
+  "dt_ms": 5,
+  "seed": 9,
+  "battery": {"from_pct": 20, "to_pct": 0, "sample_ms": 1000},
+  "checks": [
+    {"type": "haptic_count", "event": "low_battery", "count": 2},
+    {"type": "deep_sleep", "expect": true, "after": 40.5, "before": 44.0},
+    {"type": "battery_reports", "min_count": 4, "max_step_pct": 5},
+    {"type": "haptics", "expect": ["connect", "low_battery", "low_battery", "sleep"]}
+  ]
+}

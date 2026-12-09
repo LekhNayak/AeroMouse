@@ -1,0 +1,16 @@
+{
+  "name": "contact_bounce",
+  "description": "Chattering fabric contacts at press and release are ignored: one click each.",
+  "duration_s": 3.0,
+  "dt_ms": 5,
+  "seed": 6,
+  "contacts": [
+    {"pad": "index", "from": 1.0, "to": 1.2, "bounce_ms": 20},
+    {"pad": "middle", "from": 2.0, "to": 2.2, "bounce_ms": 15}
+  ],
+  "checks": [
+    {"type": "press_count", "button": "left", "from": 0.9, "to": 1.9, "count": 1},
+    {"type": "press_count", "button": "right", "from": 1.9, "to": 3.0, "count": 1},
+    {"type": "haptics", "expect": ["connect", "click", "right_click"]}
+  ]
+}

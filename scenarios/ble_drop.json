@@ -1,0 +1,20 @@
+{
+  "name": "ble_drop",
+  "description": "R11: a dropped link releases every button; a contact still held at reconnect does nothing until lifted.",
+  "duration_s": 3.8,
+  "dt_ms": 5,
+  "seed": 7,
+  "contacts": [
+    {"pad": "index", "from": 1.0, "to": 3.0},
+    {"pad": "index", "from": 3.3, "to": 3.4}
+  ],
+  "link": {"connect_at": 0.0, "drops": [{"from": 1.5, "to": 2.0}]},
+  "checks": [
+    {"type": "buttons_state", "at": 1.2, "expect": 1},
+    {"type": "buttons_state", "at": 1.5, "expect": 0},
+    {"type": "buttons_state", "at": 2.5, "expect": 0},
+    {"type": "press_count", "button": "left", "from": 1.9, "to": 3.2, "count": 0},
+    {"type": "press_count", "button": "left", "from": 3.2, "to": 3.8, "count": 1},
+    {"type": "haptics", "expect": ["connect", "click", "connect", "click"]}
+  ]
+}
