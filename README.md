@@ -15,6 +15,7 @@ firmware/
   platformio.ini   glove build
 scenarios/         L0 scenarios, each with its own pass/fail checks
 tools/plot.py      plots a simulator trace
+docs/              build guide, diagrams (docs/img), image prompts
 ```
 
 The glove and the simulator compile the same `src/core`, so what passes in L0 is the code that runs on the glove.
@@ -71,6 +72,20 @@ Choices made where the spec left room (all in [config.h](firmware/src/core/confi
 - Motion stays off for the first ~0.5 s after power-up while the gyro bias calibrates; keep the hand still.
 - Contacts are sampled at 200 Hz and accepted after 2 equal samples (≤ 10 ms), with a 30 ms lockout.
 
+## Build and test guide
+
+[docs/BUILD_GUIDE.md](docs/BUILD_GUIDE.md) takes the glove from loose parts to a tested pod in ten stages, each with a pass/fail gate: pin map, breadboard layout with every wire, serial test commands, multimeter checks and troubleshooting.
+
+| | |
+|---|---|
+| [Pin map](docs/img/01-xiao-pinout.svg) | [Schematic](docs/img/02-schematic.svg) |
+| [Breadboard layout](docs/img/03-breadboard-layout.svg) | [Build stages](docs/img/04-build-stages.svg) |
+| [Glove layout](docs/img/05-glove-layout.svg) | [Pod stack-up](docs/img/06-pod-stackup.svg) |
+
+Image-generation prompts for hero shots and mockups are in [docs/IMAGE_PROMPTS.md](docs/IMAGE_PROMPTS.md).
+
+![Breadboard layout](docs/img/03-breadboard-layout.svg)
+
 ## Screen (0.91" 128x32 SSD1306, I²C)
 
 ```
@@ -103,7 +118,7 @@ export PLATFORMIO_CORE_DIR="$PWD/.venv/platformio"
 cd firmware
 ../.venv/Scripts/pio run -e xiao_ble_sense                # build
 ../.venv/Scripts/pio run -e xiao_ble_sense -t upload      # flash over USB-C
-../.venv/Scripts/pio device monitor                       # commands: batt, imu, help
+../.venv/Scripts/pio device monitor                       # commands: batt, imu, scan, pads, buzz <n>, help
 ```
 
 The first build downloads about 675 MB (ARM GCC, Seeed nRF52 core, IMU library) and takes about 5 minutes; later builds take about 30 s.

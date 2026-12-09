@@ -44,6 +44,10 @@ bool g_imu_ok = false;
 uint32_t g_next_tick_us = 0;
 uint32_t g_next_batt_ms = 0;
 uint32_t g_imu_print_until = 0;
+uint32_t g_next_imu_print_ms = 0;
+uint32_t g_pads_print_until = 0;
+uint8_t g_last_pads = 0xFF;
+float g_raw_acc[3] = {0, 0, 0};
 char g_line[32];
 uint8_t g_line_len = 0;
 
@@ -140,6 +144,51 @@ void printBattery() {
     Serial.println("battery: no reading");
 }
 
+void printPads(uint8_t bits) {
+  static const char* kNames[aero::PAD_COUNT] = {"index(D0)", "index-side(D1)", "middle(D2)",
+                                                "ring(D3)", "pinky(D6)"};
+  Serial.print("pads:");
+  bool any = false;
+  for (uint8_t i = 0; i < aero::PAD_COUNT; ++i)
+    if (bits & (1u << i)) {
+      Serial.print(' ');
+      Serial.print(kNames[i]);
+      any = true;
+    }
+  Serial.println(any ? "" : " none touching");
+}
+
+void scanI2c() {
+  Serial.println("I2C scan (external bus D4/D5):");
+  int found = 0;
+  for (uint8_t a = 0x08; a < 0x78; ++a) {
+    Wire.beginTransmission(a);
+    if (Wire.endTransmission() != 0) continue;
+    const char* what = a == 0x36 ? "MAX17048 fuel gauge"
+                       : a == pins::OLED_ADDR ? "SSD1306 OLED"
+                       : a == 0x5A ? "DRV2605L haptic driver"
+                                   : "unknown";
+    Serial.printf("  0x%02X  %s\n", a, what);
+    ++found;
+  }
+  if (!found) Serial.println("  nothing answered: check SDA/SCL, 3V3 and GND");
+  Serial.printf("  (IMU on the internal bus: %s)\n", g_imu_ok ? "ok" : "MISSING");
+}
+
+void playEffect(int id) {
+  if (!haptics.present()) {
+    Serial.println("buzz: DRV2605L not found (run scan)");
+    return;
+  }
+  if (id < 1 || id > 123) {
+    Serial.println("buzz: effect id must be 1..123");
+    return;
+  }
+  aero::HapticSequence s = {{(uint8_t)id, 0, 0, 0, 0, 0, 0, 0}, 1};
+  haptics.play(s);
+  Serial.printf("buzz: effect %d\n", id);
+}
+
 void pollSerial() {
   while (Serial.available()) {
     char c = (char)Serial.read();
@@ -153,9 +202,18 @@ void pollSerial() {
     if (!strcmp(g_line, "batt")) {
       printBattery();
     } else if (!strcmp(g_line, "imu")) {
-      g_imu_print_until = millis() + 5000;
+      g_imu_print_until = millis() + 8000;
+      g_next_imu_print_ms = 0;
+    } else if (!strcmp(g_line, "scan")) {
+      scanI2c();
+    } else if (!strcmp(g_line, "pads")) {
+      g_pads_print_until = millis() + 30000;
+      g_last_pads = 0xFF;  // print the current state straight away
+      Serial.println("pads: live for 30 s, touch each patch");
+    } else if (!strncmp(g_line, "buzz", 4)) {
+      playEffect(atoi(g_line + 4));
     } else if (g_line[0]) {
-      Serial.println("commands: batt, imu, help");
+      Serial.println("commands: batt, imu, scan, pads, buzz <1-123>, help");
     }
   }
 }
@@ -166,8 +224,11 @@ void tick() {
   in.t_ms = millis();
   in.contacts = readContacts();
   if (g_imu_ok) {
+    g_raw_acc[0] = imu.readFloatAccelX();
+    g_raw_acc[1] = imu.readFloatAccelY();
+    g_raw_acc[2] = imu.readFloatAccelZ();
     in.gyro_dps = imu_mount::remap(imu.readFloatGyroX(), imu.readFloatGyroY(), imu.readFloatGyroZ());
-    in.accel_g = imu_mount::remap(imu.readFloatAccelX(), imu.readFloatAccelY(), imu.readFloatAccelZ());
+    in.accel_g = imu_mount::remap(g_raw_acc[0], g_raw_acc[1], g_raw_acc[2]);
   } else {
     in.accel_g.z = 1.0f;  // no IMU: the core sees a still hand
   }
@@ -198,10 +259,16 @@ void tick() {
     if (in.connected) blebas.notify(out.battery_level);
   }
 
-  if ((int32_t)(in.t_ms - g_imu_print_until) < 0 && in.t_ms % 100 == 0) {
+  if ((int32_t)(in.t_ms - g_imu_print_until) < 0 && (int32_t)(in.t_ms - g_next_imu_print_ms) >= 0) {
+    g_next_imu_print_ms = in.t_ms + 200;
     const aero::MotionPipeline& m = core.motion();
-    Serial.printf("roll %6.1f  yaw %7.1f  pitch %7.1f dps  bias z %5.2f  %s\n", m.rollDeg(),
-                  m.yawRate(), m.pitchRate(), m.bias().z, m.calibrated() ? "" : "(calibrating)");
+    Serial.printf("raw accel %5.2f %5.2f %5.2f g | roll %6.1f deg  yaw %7.1f  pitch %7.1f dps  %s\n",
+                  g_raw_acc[0], g_raw_acc[1], g_raw_acc[2], m.rollDeg(), m.yawRate(), m.pitchRate(),
+                  m.calibrated() ? "" : "(calibrating)");
+  }
+  if ((int32_t)(in.t_ms - g_pads_print_until) < 0 && in.contacts != g_last_pads) {
+    g_last_pads = in.contacts;
+    printPads(in.contacts);
   }
 
   if (out.enter_deep_sleep) {

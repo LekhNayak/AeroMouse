@@ -27,7 +27,9 @@ class BatteryMonitor {
     bool sleep;  // enter deep sleep
   };
 
-  Result update(uint32_t t_ms, const BatterySample& s);
+  // usb_present: powered from USB-C (charging, or a bench run with no battery).
+  // Reports still go out, but warnings and deep sleep are suppressed.
+  Result update(uint32_t t_ms, const BatterySample& s, bool usb_present = false);
 
   bool haveReading() const { return have_; }
   float percent() const { return pct_; }

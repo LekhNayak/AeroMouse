@@ -1,0 +1,259 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1340 800" width="1340" height="800" role="img" aria-label="Diagram 2: Aero Mouse v1 wiring schematic">
+<rect x="0.0" y="0.0" width="1340.0" height="800.0" rx="0" fill="#fbfaf6" stroke="none" stroke-width="1.5"/>
+<text x="24.0" y="34.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" text-anchor="start" font-weight="bold" fill="#222222">Diagram 2: Aero Mouse v1 wiring schematic</text>
+<text x="24.0" y="58.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="normal" fill="#555">Pod electronics. The grey connector at the left is where the glove leads plug in. Dots are junctions; crossings without a dot are not connected.</text>
+<rect x="540.0" y="110.0" width="240.0" height="430.0" rx="10" fill="#262a31" stroke="#0e1014" stroke-width="2"/>
+<text x="660.0" y="136.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" font-weight="bold" fill="#fff">XIAO nRF52840 Sense</text>
+<text x="660.0" y="154.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#cfd5df">BLE HID + gesture engine + IMU (internal)</text>
+<rect x="630.0" y="84.0" width="60.0" height="26.0" rx="5" fill="#c9ccd2" stroke="#555" stroke-width="1.5"/>
+<text x="660.0" y="102.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#222222">USB-C</text>
+<text x="660.0" y="74.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#444">5 V: charge, flash, serial</text>
+<rect x="178.0" y="140.0" width="44.0" height="400.0" rx="6" fill="#e8e6df" stroke="#777" stroke-width="1.5"/>
+<text x="200.0" y="130.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#222222">pod-glove connector</text>
+<text x="200.0" y="556.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555">8-pin header, removable pod</text>
+<rect x="528.0" y="163.0" width="12.0" height="14.0" rx="0" fill="#e0b84a" stroke="#7a5a00" stroke-width="1"/>
+<text x="548.0" y="175.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="bold" fill="#fff">D0  Index pad</text>
+<line x1="528.0" y1="170.0" x2="470.0" y2="170.0" stroke="#2a9d5c" stroke-width="2.6" stroke-linecap="round"/>
+<rect x="426.0" y="163.0" width="44.0" height="14.0" rx="2" fill="#f1e3c0" stroke="#222222" stroke-width="1.5"/>
+<text x="448.0" y="158.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">1 kΩ</text>
+<line x1="426.0" y1="170.0" x2="400.0" y2="170.0" stroke="#2a9d5c" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="400.0" y1="170.0" x2="222.0" y2="170.0" stroke="#2a9d5c" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="400.0" cy="170.0" r="4" fill="#2a9d5c" stroke="none" stroke-width="1"/>
+<line x1="400.0" y1="170.0" x2="400.0" y2="182.0" stroke="#2a9d5c" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="391.0" y="182.0" width="18.0" height="10.0" rx="0" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="416.0" y="191.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#444">TVS</text>
+<line x1="400.0" y1="192.0" x2="400.0" y2="198.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="400.0" y1="198.0" x2="400.0" y2="204.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="390.0" y1="204.0" x2="410.0" y2="204.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="394.0" y1="207.5" x2="406.0" y2="207.5" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="398.0" y1="211.0" x2="402.0" y2="211.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<circle cx="222.0" cy="170.0" r="5" fill="#fff" stroke="#222222" stroke-width="1.5"/>
+<text x="170.0" y="174.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#222222">Index pad</text>
+<rect x="528.0" y="219.0" width="12.0" height="14.0" rx="0" fill="#e0b84a" stroke="#7a5a00" stroke-width="1"/>
+<text x="548.0" y="231.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="bold" fill="#fff">D1  Index side</text>
+<line x1="528.0" y1="226.0" x2="470.0" y2="226.0" stroke="#2a9d5c" stroke-width="2.6" stroke-linecap="round"/>
+<rect x="426.0" y="219.0" width="44.0" height="14.0" rx="2" fill="#f1e3c0" stroke="#222222" stroke-width="1.5"/>
+<text x="448.0" y="214.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">1 kΩ</text>
+<line x1="426.0" y1="226.0" x2="400.0" y2="226.0" stroke="#2a9d5c" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="400.0" y1="226.0" x2="222.0" y2="226.0" stroke="#2a9d5c" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="400.0" cy="226.0" r="4" fill="#2a9d5c" stroke="none" stroke-width="1"/>
+<line x1="400.0" y1="226.0" x2="400.0" y2="238.0" stroke="#2a9d5c" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="391.0" y="238.0" width="18.0" height="10.0" rx="0" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="416.0" y="247.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#444">TVS</text>
+<line x1="400.0" y1="248.0" x2="400.0" y2="254.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="400.0" y1="254.0" x2="400.0" y2="260.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="390.0" y1="260.0" x2="410.0" y2="260.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="394.0" y1="263.5" x2="406.0" y2="263.5" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="398.0" y1="267.0" x2="402.0" y2="267.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<circle cx="222.0" cy="226.0" r="5" fill="#fff" stroke="#222222" stroke-width="1.5"/>
+<text x="170.0" y="230.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#222222">Index side</text>
+<rect x="528.0" y="275.0" width="12.0" height="14.0" rx="0" fill="#e0b84a" stroke="#7a5a00" stroke-width="1"/>
+<text x="548.0" y="287.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="bold" fill="#fff">D2  Middle pad</text>
+<line x1="528.0" y1="282.0" x2="470.0" y2="282.0" stroke="#2a9d5c" stroke-width="2.6" stroke-linecap="round"/>
+<rect x="426.0" y="275.0" width="44.0" height="14.0" rx="2" fill="#f1e3c0" stroke="#222222" stroke-width="1.5"/>
+<text x="448.0" y="270.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">1 kΩ</text>
+<line x1="426.0" y1="282.0" x2="400.0" y2="282.0" stroke="#2a9d5c" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="400.0" y1="282.0" x2="222.0" y2="282.0" stroke="#2a9d5c" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="400.0" cy="282.0" r="4" fill="#2a9d5c" stroke="none" stroke-width="1"/>
+<line x1="400.0" y1="282.0" x2="400.0" y2="294.0" stroke="#2a9d5c" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="391.0" y="294.0" width="18.0" height="10.0" rx="0" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="416.0" y="303.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#444">TVS</text>
+<line x1="400.0" y1="304.0" x2="400.0" y2="310.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="400.0" y1="310.0" x2="400.0" y2="316.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="390.0" y1="316.0" x2="410.0" y2="316.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="394.0" y1="319.5" x2="406.0" y2="319.5" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="398.0" y1="323.0" x2="402.0" y2="323.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<circle cx="222.0" cy="282.0" r="5" fill="#fff" stroke="#222222" stroke-width="1.5"/>
+<text x="170.0" y="286.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#222222">Middle pad</text>
+<rect x="528.0" y="331.0" width="12.0" height="14.0" rx="0" fill="#e0b84a" stroke="#7a5a00" stroke-width="1"/>
+<text x="548.0" y="343.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="bold" fill="#fff">D3  Ring pad</text>
+<line x1="528.0" y1="338.0" x2="470.0" y2="338.0" stroke="#2a9d5c" stroke-width="2.6" stroke-linecap="round"/>
+<rect x="426.0" y="331.0" width="44.0" height="14.0" rx="2" fill="#f1e3c0" stroke="#222222" stroke-width="1.5"/>
+<text x="448.0" y="326.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">1 kΩ</text>
+<line x1="426.0" y1="338.0" x2="400.0" y2="338.0" stroke="#2a9d5c" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="400.0" y1="338.0" x2="222.0" y2="338.0" stroke="#2a9d5c" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="400.0" cy="338.0" r="4" fill="#2a9d5c" stroke="none" stroke-width="1"/>
+<line x1="400.0" y1="338.0" x2="400.0" y2="350.0" stroke="#2a9d5c" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="391.0" y="350.0" width="18.0" height="10.0" rx="0" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="416.0" y="359.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#444">TVS</text>
+<line x1="400.0" y1="360.0" x2="400.0" y2="366.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="400.0" y1="366.0" x2="400.0" y2="372.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="390.0" y1="372.0" x2="410.0" y2="372.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="394.0" y1="375.5" x2="406.0" y2="375.5" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="398.0" y1="379.0" x2="402.0" y2="379.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<circle cx="222.0" cy="338.0" r="5" fill="#fff" stroke="#222222" stroke-width="1.5"/>
+<text x="170.0" y="342.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#222222">Ring pad</text>
+<rect x="528.0" y="387.0" width="12.0" height="14.0" rx="0" fill="#e0b84a" stroke="#7a5a00" stroke-width="1"/>
+<text x="548.0" y="399.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="start" font-weight="bold" fill="#fff">D6  Pinky pad</text>
+<line x1="528.0" y1="394.0" x2="470.0" y2="394.0" stroke="#2a9d5c" stroke-width="2.6" stroke-linecap="round"/>
+<rect x="426.0" y="387.0" width="44.0" height="14.0" rx="2" fill="#f1e3c0" stroke="#222222" stroke-width="1.5"/>
+<text x="448.0" y="382.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#222222">1 kΩ</text>
+<line x1="426.0" y1="394.0" x2="400.0" y2="394.0" stroke="#2a9d5c" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="400.0" y1="394.0" x2="222.0" y2="394.0" stroke="#2a9d5c" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="400.0" cy="394.0" r="4" fill="#2a9d5c" stroke="none" stroke-width="1"/>
+<line x1="400.0" y1="394.0" x2="400.0" y2="406.0" stroke="#2a9d5c" stroke-width="2.2" stroke-linecap="round"/>
+<rect x="391.0" y="406.0" width="18.0" height="10.0" rx="0" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="416.0" y="415.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" font-weight="normal" fill="#444">TVS</text>
+<line x1="400.0" y1="416.0" x2="400.0" y2="422.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="400.0" y1="422.0" x2="400.0" y2="428.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="390.0" y1="428.0" x2="410.0" y2="428.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="394.0" y1="431.5" x2="406.0" y2="431.5" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="398.0" y1="435.0" x2="402.0" y2="435.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<circle cx="222.0" cy="394.0" r="5" fill="#fff" stroke="#222222" stroke-width="1.5"/>
+<text x="170.0" y="398.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#222222">Pinky pad</text>
+<circle cx="222.0" cy="450.0" r="5" fill="#fff" stroke="#222222" stroke-width="1.5"/>
+<line x1="222.0" y1="450.0" x2="330.0" y2="450.0" stroke="#222222" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="330.0" y1="450.0" x2="330.0" y2="456.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="320.0" y1="456.0" x2="340.0" y2="456.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="324.0" y1="459.5" x2="336.0" y2="459.5" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="328.0" y1="463.0" x2="332.0" y2="463.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<text x="170.0" y="454.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#222222">Thumb patch = GND</text>
+<circle cx="222.0" cy="496.0" r="5" fill="#fff" stroke="#222222" stroke-width="1.5"/>
+<line x1="222.0" y1="496.0" x2="330.0" y2="496.0" stroke="#222222" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="330.0" y1="496.0" x2="330.0" y2="502.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="320.0" y1="502.0" x2="340.0" y2="502.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="324.0" y1="505.5" x2="336.0" y2="505.5" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<line x1="328.0" y1="509.0" x2="332.0" y2="509.0" stroke="#222222" stroke-width="2" stroke-linecap="round"/>
+<text x="170.0" y="500.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" font-weight="normal" fill="#222222">Middle side = GND</text>
+<text x="24.0" y="104.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#2a9d5c">Glove side</text>
+<text x="24.0" y="122.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">7 thin leads:</text>
+<text x="24.0" y="138.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#444">5 signals + 2 GND</text>
+<text x="400.0" y="590.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#444">1 kΩ + TVS sit inside the pod, right at the XIAO pins.</text>
+<text x="400.0" y="606.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#444">Internal ~13 kΩ pull-up: closed contact reads about 0.2 V.</text>
+<rect x="780.0" y="163.0" width="12.0" height="14.0" rx="0" fill="#e0b84a" stroke="#7a5a00" stroke-width="1"/>
+<text x="772.0" y="175.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="end" font-weight="bold" fill="#fff">D4  SDA</text>
+<line x1="792.0" y1="170.0" x2="830.0" y2="170.0" stroke="#2f6fdd" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="830.0" cy="170.0" r="4" fill="#2f6fdd" stroke="none" stroke-width="1"/>
+<rect x="780.0" y="219.0" width="12.0" height="14.0" rx="0" fill="#e0b84a" stroke="#7a5a00" stroke-width="1"/>
+<text x="772.0" y="231.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="end" font-weight="bold" fill="#fff">D5  SCL</text>
+<line x1="792.0" y1="226.0" x2="860.0" y2="226.0" stroke="#d9a400" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="860.0" cy="226.0" r="4" fill="#d9a400" stroke="none" stroke-width="1"/>
+<rect x="780.0" y="275.0" width="12.0" height="14.0" rx="0" fill="#e0b84a" stroke="#7a5a00" stroke-width="1"/>
+<text x="772.0" y="287.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="end" font-weight="bold" fill="#fff">D10  EN (optional)</text>
+<rect x="780.0" y="331.0" width="12.0" height="14.0" rx="0" fill="#e0b84a" stroke="#7a5a00" stroke-width="1"/>
+<text x="772.0" y="343.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="end" font-weight="bold" fill="#fff">3V3</text>
+<line x1="792.0" y1="338.0" x2="890.0" y2="338.0" stroke="#d33a3a" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="890.0" cy="338.0" r="4" fill="#d33a3a" stroke="none" stroke-width="1"/>
+<rect x="780.0" y="387.0" width="12.0" height="14.0" rx="0" fill="#e0b84a" stroke="#7a5a00" stroke-width="1"/>
+<text x="772.0" y="399.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="end" font-weight="bold" fill="#fff">GND</text>
+<line x1="792.0" y1="394.0" x2="920.0" y2="394.0" stroke="#222222" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="920.0" cy="394.0" r="4" fill="#222222" stroke="none" stroke-width="1"/>
+<line x1="830.0" y1="170.0" x2="830.0" y2="510.0" stroke="#2f6fdd" stroke-width="2.6" stroke-linecap="round"/>
+<text x="830.0" y="160.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#2f6fdd">SDA</text>
+<line x1="860.0" y1="226.0" x2="860.0" y2="530.0" stroke="#d9a400" stroke-width="2.6" stroke-linecap="round"/>
+<text x="860.0" y="216.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#a07c00">SCL</text>
+<line x1="890.0" y1="108.0" x2="890.0" y2="470.0" stroke="#d33a3a" stroke-width="2.6" stroke-linecap="round"/>
+<text x="890.0" y="98.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#d33a3a">3V3</text>
+<line x1="920.0" y1="130.0" x2="920.0" y2="490.0" stroke="#222222" stroke-width="2.6" stroke-linecap="round"/>
+<text x="920.0" y="120.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#222222">GND</text>
+<rect x="990.0" y="76.0" width="180.0" height="124.0" rx="8" fill="#fff" stroke="#222222" stroke-width="1.8"/>
+<text x="1000.0" y="96.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#222222">OLED 0.91"</text>
+<text x="1162.0" y="96.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#555">0x3C</text>
+<circle cx="990.0" cy="110.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="1000.0" y="114.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">VCC</text>
+<line x1="990.0" y1="110.0" x2="890.0" y2="110.0" stroke="#d33a3a" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="890.0" cy="110.0" r="3.5" fill="#d33a3a" stroke="none" stroke-width="1"/>
+<circle cx="990.0" cy="130.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="1000.0" y="134.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">GND</text>
+<line x1="990.0" y1="130.0" x2="920.0" y2="130.0" stroke="#222222" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="920.0" cy="130.0" r="3.5" fill="#222222" stroke="none" stroke-width="1"/>
+<circle cx="990.0" cy="150.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="1000.0" y="154.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">SDA</text>
+<line x1="990.0" y1="150.0" x2="830.0" y2="150.0" stroke="#2f6fdd" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="830.0" cy="150.0" r="3.5" fill="#2f6fdd" stroke="none" stroke-width="1"/>
+<circle cx="990.0" cy="170.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="1000.0" y="174.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">SCL</text>
+<line x1="990.0" y1="170.0" x2="860.0" y2="170.0" stroke="#d9a400" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="860.0" cy="170.0" r="3.5" fill="#d9a400" stroke="none" stroke-width="1"/>
+<rect x="990.0" y="236.0" width="180.0" height="184.0" rx="8" fill="#fff" stroke="#222222" stroke-width="1.8"/>
+<text x="1000.0" y="256.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#222222">DRV2605L haptic</text>
+<text x="1162.0" y="256.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#555">0x5A</text>
+<circle cx="990.0" cy="276.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="1000.0" y="280.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">VIN</text>
+<line x1="990.0" y1="276.0" x2="890.0" y2="276.0" stroke="#d33a3a" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="890.0" cy="276.0" r="3.5" fill="#d33a3a" stroke="none" stroke-width="1"/>
+<circle cx="990.0" cy="296.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="1000.0" y="300.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">GND</text>
+<line x1="990.0" y1="296.0" x2="920.0" y2="296.0" stroke="#222222" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="920.0" cy="296.0" r="3.5" fill="#222222" stroke="none" stroke-width="1"/>
+<circle cx="990.0" cy="316.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="1000.0" y="320.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">SDA</text>
+<line x1="990.0" y1="316.0" x2="830.0" y2="316.0" stroke="#2f6fdd" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="830.0" cy="316.0" r="3.5" fill="#2f6fdd" stroke="none" stroke-width="1"/>
+<circle cx="990.0" cy="336.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="1000.0" y="340.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">SCL</text>
+<line x1="990.0" y1="336.0" x2="860.0" y2="336.0" stroke="#d9a400" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="860.0" cy="336.0" r="3.5" fill="#d9a400" stroke="none" stroke-width="1"/>
+<circle cx="990.0" cy="356.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="1000.0" y="360.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">EN</text>
+<line x1="792.0" y1="282.0" x2="960.0" y2="282.0" stroke="#ee7b1a" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="960.0" y1="282.0" x2="960.0" y2="356.0" stroke="#ee7b1a" stroke-width="2.6" stroke-linecap="round"/>
+<line x1="960.0" y1="356.0" x2="990.0" y2="356.0" stroke="#ee7b1a" stroke-width="2.6" stroke-linecap="round"/>
+<text x="840.0" y="272.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" font-weight="normal" fill="#b55a00">optional</text>
+<rect x="990.0" y="446.0" width="180.0" height="124.0" rx="8" fill="#fff" stroke="#222222" stroke-width="1.8"/>
+<text x="1000.0" y="466.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" text-anchor="start" font-weight="bold" fill="#222222">MAX17048 gauge</text>
+<text x="1162.0" y="466.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#555">0x36</text>
+<circle cx="990.0" cy="482.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="1000.0" y="486.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">VIN</text>
+<line x1="990.0" y1="482.0" x2="890.0" y2="482.0" stroke="#d33a3a" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="890.0" cy="482.0" r="3.5" fill="#d33a3a" stroke="none" stroke-width="1"/>
+<circle cx="990.0" cy="498.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="1000.0" y="502.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">GND</text>
+<line x1="990.0" y1="498.0" x2="920.0" y2="498.0" stroke="#222222" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="920.0" cy="498.0" r="3.5" fill="#222222" stroke="none" stroke-width="1"/>
+<circle cx="990.0" cy="514.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="1000.0" y="518.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">SDA</text>
+<line x1="990.0" y1="514.0" x2="830.0" y2="514.0" stroke="#2f6fdd" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="830.0" cy="514.0" r="3.5" fill="#2f6fdd" stroke="none" stroke-width="1"/>
+<circle cx="990.0" cy="530.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="1000.0" y="534.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">SCL</text>
+<line x1="990.0" y1="530.0" x2="860.0" y2="530.0" stroke="#d9a400" stroke-width="2.2" stroke-linecap="round"/>
+<circle cx="860.0" cy="530.0" r="3.5" fill="#d9a400" stroke="none" stroke-width="1"/>
+<circle cx="1070.0" cy="570.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="1070.0" y="586.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="normal" fill="#222222">BAT</text>
+<rect x="1215.0" y="296.0" width="100.0" height="60.0" rx="8" fill="#fff" stroke="#222222" stroke-width="1.8"/>
+<text x="1265.0" y="322.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" font-weight="bold" fill="#222222">LRA motor</text>
+<text x="1265.0" y="340.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555">8-10 mm</text>
+<line x1="1170.0" y1="306.0" x2="1215.0" y2="306.0" stroke="#7b3fb5" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="1170.0" y1="346.0" x2="1215.0" y2="346.0" stroke="#7b3fb5" stroke-width="2.4" stroke-linecap="round"/>
+<text x="1176.0" y="300.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#7b3fb5">OUT+</text>
+<text x="1176.0" y="362.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="10.5" text-anchor="start" font-weight="normal" fill="#7b3fb5">OUT-</text>
+<circle cx="1170.0" cy="306.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<circle cx="1170.0" cy="346.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="1265.0" y="378.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555">no polarity</text>
+<rect x="330.0" y="650.0" width="130.0" height="90.0" rx="8" fill="#fff" stroke="#222222" stroke-width="1.8"/>
+<text x="395.0" y="676.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13.5" text-anchor="middle" font-weight="bold" fill="#222222">600 mAh LiPo</text>
+<text x="395.0" y="694.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555">protected, 503040</text>
+<text x="395.0" y="712.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555">JST-PH plug</text>
+<rect x="588.0" y="540.0" width="24.0" height="12.0" rx="0" fill="#e0b84a" stroke="#7a5a00" stroke-width="1"/>
+<rect x="688.0" y="540.0" width="24.0" height="12.0" rx="0" fill="#e0b84a" stroke="#7a5a00" stroke-width="1"/>
+<text x="600.0" y="534.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">BAT-</text>
+<text x="700.0" y="534.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" font-weight="bold" fill="#fff">BAT+</text>
+<text x="650.0" y="568.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#555">underside pads</text>
+<path d="M 460 668 L 600 668 L 600 552" fill="none" stroke="#222222" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="470.0" y="662.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#222222">-</text>
+<path d="M 460 716 L 500 716" fill="none" stroke="#d33a3a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="500.0" cy="716.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<line x1="500.0" y1="716.0" x2="540.0" y2="702.0" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="550.0" cy="716.0" r="4" fill="#fff" stroke="#222222" stroke-width="1.4"/>
+<text x="525.0" y="740.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" text-anchor="middle" font-weight="bold" fill="#222222">slide switch</text>
+<path d="M 550 716 L 700 716 L 700 552" fill="none" stroke="#d33a3a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="470.0" y="712.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="14" text-anchor="start" font-weight="bold" fill="#d33a3a">+</text>
+<circle cx="700.0" cy="716.0" r="4" fill="#d33a3a" stroke="none" stroke-width="1"/>
+<path d="M 700 716 L 1070 716 L 1070 570" fill="none" stroke="#d33a3a" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="900.0" y="708.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" text-anchor="middle" font-weight="normal" fill="#444">same node: gauge sees the cell directly</text>
+<text x="900.0" y="740.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" text-anchor="middle" font-weight="bold" fill="#d33a3a">Charging only works with the switch ON.</text>
+<text x="24.0" y="650.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" font-weight="bold" fill="#222222">Nets</text>
+<rect x="24.0" y="660.0" width="22.0" height="10.0" rx="2" fill="#d33a3a" stroke="none" stroke-width="1.5"/>
+<text x="54.0" y="670.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">3V3</text>
+<rect x="24.0" y="678.0" width="22.0" height="10.0" rx="2" fill="#222222" stroke="none" stroke-width="1.5"/>
+<text x="54.0" y="688.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">GND</text>
+<rect x="24.0" y="696.0" width="22.0" height="10.0" rx="2" fill="#2f6fdd" stroke="none" stroke-width="1.5"/>
+<text x="54.0" y="706.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">SDA</text>
+<rect x="24.0" y="714.0" width="22.0" height="10.0" rx="2" fill="#d9a400" stroke="none" stroke-width="1.5"/>
+<text x="54.0" y="724.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">SCL</text>
+<rect x="24.0" y="732.0" width="22.0" height="10.0" rx="2" fill="#2a9d5c" stroke="none" stroke-width="1.5"/>
+<text x="54.0" y="742.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">Electrode</text>
+<rect x="24.0" y="750.0" width="22.0" height="10.0" rx="2" fill="#7b3fb5" stroke="none" stroke-width="1.5"/>
+<text x="54.0" y="760.0" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#222222">Haptic out</text>
+</svg>

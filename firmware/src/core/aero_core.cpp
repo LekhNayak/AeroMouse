@@ -201,7 +201,7 @@ void AeroCore::step(const CoreInput& in, Output& out) {
   motion_.update(in.gyro_dps, in.accel_g, dt);
 
   // 2. Battery.
-  BatteryMonitor::Result b = battery_.update(t, in.battery);
+  BatteryMonitor::Result b = battery_.update(t, in.battery, in.usb_present);
   if (b.report) {
     out.battery_level_due = true;
     out.battery_level = b.level;

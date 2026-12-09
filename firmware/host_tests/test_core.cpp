@@ -149,6 +149,32 @@ static void test_battery_monitor() {
   CHECK(!v.update(5000, sample(40, 3.29f)).sleep);  // requested only once
 }
 
+static void test_battery_on_usb() {
+  Config cfg;
+  BatteryMonitor b;
+  b.configure(cfg);
+  b.reset();
+  // Bench run, gauge fitted but no battery: reads 0 %, 0 V. USB is plugged in.
+  bool slept = false, warned = false;
+  for (uint32_t t = 0; t < 20000; t += 1000) {
+    BatteryMonitor::Result r = b.update(t, sample(0, 0.0f), true);
+    slept = slept || r.sleep;
+    warned = warned || r.warn;
+  }
+  CHECK(!slept);
+  CHECK(!warned);
+  // Unplugged with the same reading: now it warns once and sleeps.
+  int warns = 0;
+  bool sleeps = false;
+  for (uint32_t t = 20000; t < 30000; t += 1000) {
+    BatteryMonitor::Result r = b.update(t, sample(1.0f, 3.2f), false);
+    warns += r.warn;
+    sleeps = sleeps || r.sleep;
+  }
+  CHECK(warns == 1);
+  CHECK(sleeps);
+}
+
 static bool seqIs(const HapticSequence& s, const uint8_t* want, int n) {
   if (s.count != n) return false;
   return std::memcmp(s.steps, want, (size_t)n) == 0;
@@ -262,6 +288,7 @@ int main() {
       {"bias_calibration", test_bias_calibration},
       {"voltage_lookup", test_voltage_lookup},
       {"battery_monitor", test_battery_monitor},
+      {"battery_on_usb", test_battery_on_usb},
       {"haptic_map", test_haptic_map},
       {"core_link_drop", test_core_link_drop},
       {"core_report_clamp", test_core_report_clamp},

@@ -55,7 +55,7 @@ void BatteryMonitor::reset() {
   sleep_requested_ = false;
 }
 
-BatteryMonitor::Result BatteryMonitor::update(uint32_t t_ms, const BatterySample& s) {
+BatteryMonitor::Result BatteryMonitor::update(uint32_t t_ms, const BatterySample& s, bool usb_present) {
   Result r = {false, 0, false, false};
   if (!s.valid) return r;
   have_ = true;
@@ -75,17 +75,19 @@ BatteryMonitor::Result BatteryMonitor::update(uint32_t t_ms, const BatterySample
   // Warnings, each once per discharge.
   if (warned_high_ && pct_ >= cfg_.warn_pct_high + cfg_.warn_rearm_pct) warned_high_ = false;
   if (warned_low_ && pct_ >= cfg_.warn_pct_low + cfg_.warn_rearm_pct) warned_low_ = false;
-  if (pct_ <= cfg_.warn_pct_low && !warned_low_) {
-    warned_low_ = warned_high_ = true;
-    r.warn = true;
-  } else if (pct_ <= cfg_.warn_pct_high && !warned_high_) {
-    warned_high_ = true;
-    r.warn = true;
+  if (!usb_present) {
+    if (pct_ <= cfg_.warn_pct_low && !warned_low_) {
+      warned_low_ = warned_high_ = true;
+      r.warn = true;
+    } else if (pct_ <= cfg_.warn_pct_high && !warned_high_) {
+      warned_high_ = true;
+      r.warn = true;
+    }
   }
 
   // Deep sleep. Voltage counts only when the reading is plausible.
   bool low = pct_ <= cfg_.sleep_pct || (volts_ > 1.0f && volts_ <= cfg_.sleep_volts);
-  low_count_ = low ? (uint8_t)(low_count_ < 255 ? low_count_ + 1 : 255) : 0;
+  low_count_ = (low && !usb_present) ? (uint8_t)(low_count_ < 255 ? low_count_ + 1 : 255) : 0;
   if (low_count_ >= cfg_.sleep_confirm_samples && !sleep_requested_) {
     sleep_requested_ = true;
     r.sleep = true;
